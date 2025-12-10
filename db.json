@@ -1,0 +1,407 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "nombre": "Juan Pérez",
+      "email": "estudiante@universidad.edu",
+      "password": "password123",
+      "rol": "estudiante"
+    },
+    {
+      "id": "2",
+      "nombre": "María García",
+      "email": "profesor@universidad.edu",
+      "password": "profesor123",
+      "rol": "profesor"
+    },
+    {
+      "id": "3",
+      "nombre": "Admin Sistema",
+      "email": "admin@universidad.edu",
+      "password": "admin123",
+      "rol": "admin"
+    },
+    {
+      "id": "b65b",
+      "nombre": "jhon",
+      "email": "jhon@gmail.com",
+      "password": "jhon1234",
+      "rol": "estudiante"
+    },
+    {
+      "id": "9c3b",
+      "nombre": "1231321",
+      "email": "asdasda@gmail.com",
+      "password": "123123",
+      "rol": "estudiante"
+    },
+    {
+      "id": "9f7f",
+      "nombre": "Worstsss",
+      "email": "worstss@gmail.com",
+      "password": "123123",
+      "rol": "estudiante"
+    },
+    {
+      "id": "967a",
+      "nombre": "MARCO ANTONIO",
+      "email": "123123@gmail.com",
+      "password": "123123",
+      "rol": "estudiante"
+    }
+  ],
+  "horarios": [
+    {
+      "id": "h1",
+      "dia": "Lunes",
+      "horaInicio": "08:00",
+      "horaFin": "10:00",
+      "cursoId": "CALC-II",
+      "profesor": "Dr. González",
+      "nota": "Llevar calculadora científica",
+      "color": "#6366f1",
+      "creditos": 4
+    },
+    {
+      "id": "h2",
+      "dia": "Lunes",
+      "horaInicio": "10:00",
+      "horaFin": "12:00",
+      "cursoId": "BD-101",
+      "profesor": "Prof. Martínez",
+      "nota": "Traer laptop para prácticas",
+      "color": "#84cc16",
+      "creditos": 3
+    },
+    {
+      "id": "h3",
+      "dia": "Martes",
+      "horaInicio": "14:00",
+      "horaFin": "16:00",
+      "cursoId": "FIS-III",
+      "profesor": "Dra. Rodríguez",
+      "nota": "Laboratorio cada 2 semanas",
+      "color": "#64daf2",
+      "creditos": 4
+    },
+    {
+      "id": "h4",
+      "dia": "Miércoles",
+      "horaInicio": "08:00",
+      "horaFin": "10:00",
+      "cursoId": "DEV-WEB",
+      "profesor": "Ing. López",
+      "nota": "Proyecto final en equipos",
+      "color": "#8b5cf6",
+      "creditos": 3
+    },
+    {
+      "id": "h5",
+      "dia": "Jueves",
+      "horaInicio": "16:00",
+      "horaFin": "18:00",
+      "cursoId": "IA-201",
+      "profesor": "Dr. Chen",
+      "nota": "Implementar algoritmos en Python",
+      "color": "#6366f1",
+      "creditos": 4
+    },
+    {
+      "id": "h6",
+      "dia": "Viernes",
+      "horaInicio": "10:00",
+      "horaFin": "12:00",
+      "cursoId": "EST-301",
+      "profesor": "Prof. Silva",
+      "nota": "Usar software estadístico R",
+      "color": "#6366f1",
+      "creditos": 3
+    },
+    {
+      "id": "42bf",
+      "dia": "Martes",
+      "horaInicio": "08:00",
+      "horaFin": "10:00",
+      "cursoId": "CALC-II",
+      "profesor": "Dr. González",
+      "nota": "Clase de repaso",
+      "color": "#6ef264",
+      "creditos": 4
+    }
+  ],
+  "tasks": [
+    {
+      "id": "2",
+      "title": "Estudiar para Examen de Cálculo II",
+      "description": "Repasar integrales dobles y triples, teorema de Green",
+      "subject": "Cálculo II",
+      "priority": "alta",
+      "status": "pendiente",
+      "dueDate": "2025-12-15T00:00:00.000Z",
+      "createdAt": "2024-12-03T11:00:00.000Z",
+      "tags": [
+        "examen",
+        "matemáticas",
+        "importante"
+      ],
+      "notes": [
+        {
+          "id": "n3",
+          "content": "Temas confirmados para el examen:\n- Integrales dobles en coordenadas polares\n- Teorema de Green\n- Jacobiano\n- Aplicaciones físicas",
+          "createdAt": "2024-12-15T16:00:00.000Z"
+        }
+      ],
+      "links": [
+        "https://www.khanacademy.org/math/multivariable-calculus",
+        "https://tutorial.math.lamar.edu/Classes/CalcIII/CalcIII.aspx"
+      ],
+      "color": "#fa0064"
+    },
+    {
+      "id": "3",
+      "title": "Leer Capítulos 5-7 de Base de Datos",
+      "description": "Normalización, diseño de esquemas relacionales y álgebra relacional",
+      "subject": "Bases de Datos",
+      "priority": "media",
+      "status": "pendiente",
+      "dueDate": "2025-12-15T00:00:00.000Z",
+      "createdAt": "2024-12-02T09:00:00.000Z",
+      "tags": [
+        "lectura",
+        "teoría"
+      ],
+      "notes": [],
+      "links": [
+        "https://www.db-book.com/"
+      ],
+      "color": "#5db182"
+    },
+    {
+      "id": "4",
+      "title": "Hacer Laboratorio de Física",
+      "description": "Experimento sobre circuitos RC y análisis de carga/descarga de capacitores",
+      "subject": "Física III",
+      "priority": "media",
+      "status": "completada",
+      "dueDate": "2025-01-12T17:00:00.000Z",
+      "createdAt": "2024-12-04T13:00:00.000Z",
+      "tags": [
+        "laboratorio",
+        "experimento"
+      ],
+      "notes": [
+        {
+          "id": "n4",
+          "content": "Llevar:\n- Calculadora científica\n- Hojas milimétricas\n- Reportar errores experimentales",
+          "createdAt": "2024-12-08T10:00:00.000Z"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "5",
+      "title": "Presentación de Proyecto Web",
+      "description": "Demo de aplicación React con backend Node.js y MongoDB",
+      "subject": "Desarrollo Web",
+      "priority": "alta",
+      "status": "pendiente",
+      "dueDate": "2025-12-15T00:00:00.000Z",
+      "createdAt": "2024-11-28T08:00:00.000Z",
+      "tags": [
+        "proyecto",
+        "presentación",
+        "web"
+      ],
+      "notes": [
+        {
+          "id": "n5",
+          "content": "Preparar slides con:\n- Arquitectura del sistema\n- Diagrama de base de datos\n- Demo en vivo\n- Código destacado",
+          "createdAt": "2024-12-12T11:30:00.000Z"
+        },
+        {
+          "id": "n6",
+          "content": "Probar la demo en diferentes navegadores antes de presentar",
+          "createdAt": "2024-12-18T14:00:00.000Z"
+        }
+      ],
+      "links": [
+        "https://github.com/usuario/proyecto-web",
+        "https://proyecto-demo.vercel.app"
+      ],
+      "color": "#f7c53b"
+    },
+    {
+      "id": "6",
+      "title": "Práctica de Inglés - Unit 8",
+      "description": "Ejercicios de gramática: Past Perfect y reported speech",
+      "subject": "Inglés Técnico",
+      "priority": "baja",
+      "status": "completada",
+      "dueDate": "2025-12-15T23:59:59.000Z",
+      "createdAt": "2024-12-20T10:00:00.000Z",
+      "tags": [
+        "práctica",
+        "idiomas"
+      ],
+      "notes": [
+        {
+          "id": "n7",
+          "content": "Completado. Obtuve 95/100 en el quiz online.",
+          "createdAt": "2024-12-27T19:00:00.000Z"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "7",
+      "title": "Investigación de Machine Learning",
+      "description": "Paper sobre redes neuronales convolucionales aplicadas a visión computacional",
+      "subject": "Inteligencia Artificial",
+      "priority": "media",
+      "status": "completada",
+      "dueDate": "2025-12-15T23:59:59.000Z",
+      "createdAt": "2024-12-05T12:00:00.000Z",
+      "tags": [
+        "investigación",
+        "IA",
+        "paper"
+      ],
+      "notes": [
+        {
+          "id": "n8",
+          "content": "Papers a revisar:\n- LeNet-5\n- AlexNet\n- ResNet\n- VGG",
+          "createdAt": "2024-12-14T15:45:00.000Z"
+        }
+      ],
+      "links": [
+        "https://arxiv.org/",
+        "https://paperswithcode.com/",
+        "https://cs231n.github.io/"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Tarea de Estadística",
+      "description": "Problemas de distribución normal y pruebas de hipótesis",
+      "subject": "Estadística",
+      "priority": "media",
+      "status": "completada",
+      "dueDate": "2025-12-15T00:00:00.000Z",
+      "createdAt": "2024-12-22T09:00:00.000Z",
+      "tags": [
+        "tarea",
+        "ejercicios"
+      ],
+      "notes": [],
+      "links": [],
+      "color": "#75ff8c"
+    },
+    {
+      "id": "1764714490534",
+      "title": "Diseño de Patrones Proyecto",
+      "description": "Tarjeta de credito ",
+      "subject": "Diseño de Patrones ",
+      "priority": "alta",
+      "status": "pendiente",
+      "dueDate": "2025-12-03T00:00:00.000Z",
+      "createdAt": "2025-12-02T22:28:10.534Z",
+      "tags": [
+        "#patrones"
+      ],
+      "notes": [],
+      "links": []
+    },
+    {
+      "id": "1764715047467",
+      "title": "Poryectofinal esta",
+      "description": "Presentacion el Sabado Corregir todo",
+      "subject": "Estadistica",
+      "priority": "media",
+      "status": "pendiente",
+      "dueDate": "2025-12-05T00:00:00.000Z",
+      "createdAt": "2025-12-02T22:37:27.467Z",
+      "tags": [
+        "Estadistica",
+        "inferencial"
+      ],
+      "notes": [],
+      "links": []
+    },
+    {
+      "id": "1764715184205",
+      "title": "Es",
+      "description": "aw",
+      "subject": "aw",
+      "priority": "media",
+      "status": "pendiente",
+      "dueDate": "2025-12-11T00:00:00.000Z",
+      "createdAt": "2025-12-02T22:39:44.205Z",
+      "tags": [
+        "aw"
+      ],
+      "notes": [],
+      "links": [],
+      "color": "#622260"
+    }
+  ],
+  "settings": {
+    "theme": "light",
+    "subjectColors": {
+      "Algoritmos y Estructuras de Datos": "#3b82f6",
+      "Cálculo II": "#ef4444",
+      "Bases de Datos": "#10b981",
+      "Física III": "#f59e0b",
+      "Desarrollo Web": "#8b5cf6",
+      "Inglés Técnico": "#06b6d4",
+      "Inteligencia Artificial": "#ec4899",
+      "Estadística": "#84cc16"
+    }
+  },
+  "gradeSubjects": [
+    {
+      "id": "gs1",
+      "nombre": "Cálculo II",
+      "notas": [
+        {
+          "id": "g1",
+          "nota": 17,
+          "porcentaje": 20
+        },
+        {
+          "id": "g2",
+          "nota": 13,
+          "porcentaje": 20
+        },
+        {
+          "nota": 6,
+          "porcentaje": 20,
+          "id": "2ff119c8-183e-4a68-9554-e7592d3355b5"
+        },
+        {
+          "nota": 13,
+          "porcentaje": 40,
+          "id": "40e4a2e7-a0b4-4c81-b318-a6e28521b150"
+        }
+      ],
+      "notaAprobacion": 11.6,
+      "userId": "1",
+      "createdAt": "2024-12-01T10:00:00.000Z",
+      "updatedAt": "2025-12-10T03:00:38.513Z"
+    },
+    {
+      "id": "gs2",
+      "nombre": "Bases de Datos",
+      "notas": [
+        {
+          "id": "g3",
+          "nota": 90,
+          "porcentaje": 30
+        }
+      ],
+      "notaAprobacion": 20,
+      "userId": "1",
+      "createdAt": "2024-12-02T11:00:00.000Z",
+      "updatedAt": "2025-12-10T03:06:24.147Z"
+    }
+  ]
+}
